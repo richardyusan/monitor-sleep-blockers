@@ -1,16 +1,36 @@
-# Monitor Sleep Blockers (Linux)
+<p align="center">
+  <img src="data/icons/hicolor/scalable/apps/io.github.richardyusan.MonitorSleepBlockers.svg" width="96" alt="Monitor Sleep Blockers icon">
+</p>
 
-<img src="data/icons/hicolor/scalable/apps/io.github.richardyusan.MonitorSleepBlockers.svg" width="96" align="right" alt="App icon">
+<h1 align="center">Monitor Sleep Blockers</h1>
 
-A small GTK desktop app **for Linux** that shows which applications are
-preventing your computer from going to sleep or turning off the screen. It is
-the Linux counterpart of `powercfg /requests` on Windows, with a window and a
-**Refresh** button.
+<p align="center">
+  See which apps and services keep your <b>Linux</b> computer awake or its screen on.<br>
+  The counterpart of <code>powercfg /requests</code> on Windows, with a window and a <b>Refresh</b> button.
+</p>
 
-> **Linux only.** This tool uses systemd-logind and the GNOME Session Manager
-> over D-Bus. It does not work on Windows or macOS.
+<p align="center">
+  <a href="https://github.com/richardyusan/monitor-sleep-blockers/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/richardyusan/monitor-sleep-blockers"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img alt="platform: Linux" src="https://img.shields.io/badge/platform-Linux-FCC624?logo=linux&logoColor=white">
+  <img alt="GTK: 4" src="https://img.shields.io/badge/GTK-4-4A86CF?logo=gtk&logoColor=white">
+  <img alt="Python: 3.9+" src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#requirements">Requirements</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#understanding-the-results">Understanding the results</a> ·
+  <a href="#command-line-equivalents">Command line</a>
+</p>
 
 ![Screenshot of Monitor Sleep Blockers](docs/screenshot.png)
+
+> **Linux only.** This tool uses systemd-logind and the GNOME Session Manager
+> over D-Bus. It does not work on Windows or macOS. On an IdeaPad with Windows,
+> the [IdeaPad 14ALC6 Toolkit](https://github.com/richardyusan/ideapad-14alc6-toolkit)
+> has the same kind of list.
 
 ## Features
 
@@ -111,6 +131,15 @@ gdbus call --session --dest org.gnome.SessionManager \
   --object-path /org/gnome/SessionManager \
   --method org.gnome.SessionManager.IsInhibited 8
 ```
+
+## More tools like this
+
+| Project | What it does | Runs on |
+|---|---|---|
+| [ideapad-14alc6-toolkit](https://github.com/richardyusan/ideapad-14alc6-toolkit) | Conservation Mode, fan control and a list of what keeps the laptop awake, in one app | Windows |
+| [ideapad-fan-control](https://github.com/richardyusan/ideapad-fan-control) | Set the cooling fan speed: automatic, manual or dust cleaning | Linux, Windows |
+| [ideapad-conservation-mode](https://github.com/richardyusan/ideapad-conservation-mode) | Stop charging at about 60% to spare the battery, with a GNOME toggle | Linux, Windows |
+| [ideapad-linux-wifi-powersave-settings](https://github.com/richardyusan/ideapad-linux-wifi-powersave-settings) | Fix Wi-Fi dropouts: power save, connection timeouts, Realtek workarounds | Linux |
 
 ## License
 
